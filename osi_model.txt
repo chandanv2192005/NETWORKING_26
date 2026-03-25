@@ -1,0 +1,29 @@
+# OSI Model Information
+
+## Layer 7: Application
+- Real-world equivalent: Your eyes
+- Real-world example: https://mail.google.com
+
+## Layer 6: Presentation
+- Real-world equivalent: Application encryption (SSL/TLS)
+- Real-world example: SSL encryption
+
+## Layer 5: Session
+- Real-world equivalent: Control protocols, tunneling protocols
+- Real-world example: Link the presentation to the transport
+
+## Layer 4: Transport
+- Real-world equivalent: TCP segment, UDP datagram
+- Real-world example: TCP encapsulation
+
+## Layer 3: Network
+- Real-world equivalent: IP Address, Router, Packet
+- Real-world example: IP encapsulation
+
+## Layer 2: Data Link
+- Real-world equivalent: Frame, MAC address, Extended Unique Identifier (EUI-48, EUI-64), Switch
+- Real-world example: Ethernet
+
+## Layer 1: Physical
+- Real-world equivalent: Cables, fiber, and the signal itself
+- Real-world example: Electrical signals
